@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Success Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <section class="form-section">
+            <div class="content-wrapper">
+                <header>
+                    <h1>Ready to start your success story?</h1>
+                    <p class="subtitle">Signup to our website and start leafing through your favorite literature today!</p>
+                </header>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="full-name">Full name</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="janedoe@mail.com" required>
+                    </div>
+
+                    <div class="form-group active">
+                        <label for="interest">Area of interest</label>
+                        <select id="interest" name="interest">
+                            <option value="" disabled selected>Select your interest</option>
+                            <option value="fiction">Fiction</option>
+                            <option value="non-fiction">Non-Fiction</option>
+                            <option value="science">Science</option>
+                            <option value="history">History</option>
+                        </select>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms & Conditions</a></label>
+                    </div>
+
+                    <button type="submit" class="btn-signup">Sign up</button>
+                </form>
+            </div>
+        </section>
+       <div class="image-section">  
+
+          <!-- Illustration de remplacement-->
+            <img src="IMAGE/image.jpg.jpeg" alt="Illustration d'une personne lisant un livre">
+    </div>
+    </main>
+</body>
+</html>

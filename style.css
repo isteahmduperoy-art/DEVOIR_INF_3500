@@ -1,0 +1,180 @@
+/* Variables de couleurs */
+:root {
+    --primary-blue: #87CEEB; /* Bleu clair pour le bouton et les éléments actifs */
+    --text-dark: #333333;
+    --text-gray: #757575;
+    --border-color: #e0e0e0;
+    --bg-white: #ffffff;
+}
+
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    background-color: var(--bg-white);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Section Formulaire (Gauche) */
+.form-section {
+    flex: 1;
+    padding: 60px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.content-wrapper {
+    max-width: 400px;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+/* Champs de formulaire */
+.form-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.75rem;
+    color: var(--text-gray);
+    margin-bottom: 5px;
+}
+
+.form-group input, 
+.form-group select {
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 0;
+    font-size: 0.9rem;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color: #ccc;
+}
+
+/* Style spécifique pour le champ actif (Area of interest dans l'image) */
+.form-group.active input,
+.form-group.active select,
+.form-group input:focus,
+.form-group select:focus {
+    border-bottom: 2px solid var(--primary-blue);
+}
+
+.form-group.active label {
+    color: var(--primary-blue);
+}
+
+/* Case à cocher */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.85rem;
+}
+
+.checkbox-group input {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    color: var(--text-gray);
+}
+
+.checkbox-group a {
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+/* Bouton Sign up */
+.btn-signup {
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 50px; /* Style pilule */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(135, 206, 235, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-signup:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(135, 206, 235, 0.4);
+}
+
+/* Section Image (Droite) */
+.image-section {
+    flex: 1;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.image-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .form-section {
+        padding: 40px;
+        order: 2;
+    }
+
+    .image-section {
+        padding: 40px;
+        order: 1;
+    }
+    
+    .content-wrapper {
+        max-width: 100%;
+    }
+}
